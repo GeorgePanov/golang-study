@@ -4,5 +4,6 @@ func main() {
 	// dz1()
 	// dz2()
 	// dz3()
-	dz4()
+	// dz4()
+	dz5()
 }
