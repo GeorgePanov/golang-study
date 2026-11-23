@@ -2,5 +2,6 @@ package main
 
 func main() {
 	// dz1()
-	dz2()
+	// dz2()
+	dz3()
 }
