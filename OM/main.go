@@ -3,5 +3,6 @@ package main
 func main() {
 	// dz1()
 	// dz2()
-	dz3()
+	// dz3()
+	dz4()
 }
