@@ -12,9 +12,7 @@ func dz3() {
 	fmt.Printf("%d ч %d м %d с\n", hours, minutes, seconds)
 
 	filmSize := 4_831_838_208
-	kb := float64(filmSize / 1024)
-	mb := float64(kb / 1024)
-	gb := float64(mb / 1024)
+	fileSizeInGB := float64(filmSize) / 1024 / 1024 / 1024
 
-	fmt.Printf("%.2f\n", gb)
+	fmt.Printf("%.2f\n", fileSizeInGB)
 }

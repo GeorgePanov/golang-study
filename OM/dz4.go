@@ -18,7 +18,7 @@ func formatReceipt(filmName string, tickets int, price int) (string, int) {
 	return filmName, totalPrice
 }
 
-func isAllowed(age int, filmAge int) bool {
+func isAllowed(age, filmAge int) bool {
 	return age >= filmAge
 }
 
