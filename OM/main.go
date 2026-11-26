@@ -10,5 +10,6 @@ func main() {
 	// dz7()
 	// dz8()
 	// dz9()
-	dzPointers()
+	// dzPointers()
+	dz10()
 }
