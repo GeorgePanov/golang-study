@@ -5,7 +5,7 @@ import (
 	"strings"
 )
 
-type User struct {
+type UserInGPTArraysAndMaps struct {
 	Name string
 	Age  int
 }
@@ -225,7 +225,7 @@ func highestSalary(salaries map[string]int) string {
 	return resultName
 }
 
-func groupByAge(users []User) map[int][]string {
+func groupByAge(users []UserInGPTArraysAndMaps) map[int][]string {
 	result := map[int][]string{}
 
 	for _, value := range users {
