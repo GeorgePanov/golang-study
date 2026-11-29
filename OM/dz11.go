@@ -153,8 +153,8 @@ func handleRequest(movieTitle string) (err error) {
 }
 
 type Movie2 struct {
-	name string `json:name`
-	year string `json:year`
+	Name string `json:"name"`
+	Year string `json:"year"`
 }
 
 func loadCatalog(files []string) (movie []Movie2, err error) {
