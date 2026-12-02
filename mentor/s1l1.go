@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func s1l1() {
-	task2()
+	l1task2()
 }
 
 const taxRate13 = 0.13
@@ -12,7 +12,7 @@ const taxRate18 = 0.18
 const dollar = 82.85
 
 // Получаем зп gross и выводим её в net и в usd
-func task2() {
+func l1task2() {
 	var gross int
 	fmt.Println("Введите свою зарплату до налогов")
 	fmt.Scan(&gross)
