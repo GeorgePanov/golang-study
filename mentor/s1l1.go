@@ -2,6 +2,17 @@ package main
 
 import "fmt"
 
+/**
+// Ввод с клавиатуры
+var name string
+fmt.Print("Как тебя зовут? ")
+fmt.Scanln(&name)          			// читает одно слово до Enter
+
+reader := bufio.NewReader(os.Stdin)
+line, _ := reader.ReadString('\n')	// вся строка целиком, с пробелами
+line = strings.TrimSpace(line)    	// убираем перевод строки
+*/
+
 func s1l1() {
 	l1task2()
 }
@@ -22,7 +33,7 @@ func l1task2() {
 	net18 := float64(gross) * (1 - taxRate18)
 
 	fmt.Println("Твоя зп чистыми на руки:")
-	fmt.Printf(" - eсли у тебя 13%% налога: %.0f (%.2f USD)\n", net13, net13/dollar)
-	fmt.Printf(" - eсли у тебя 15%% налога: %.0f (%.2f USD)\n", net15, net15/dollar)
-	fmt.Printf(" - eсли у тебя 18%% налога: %.0f (%.2f USD)\n", net18, net18/dollar)
+	fmt.Printf(" - если у тебя 13%% налога: %.0f (%.2f USD)\n", net13, net13/dollar)
+	fmt.Printf(" - если у тебя 15%% налога: %.0f (%.2f USD)\n", net15, net15/dollar)
+	fmt.Printf(" - если у тебя 18%% налога: %.0f (%.2f USD)\n", net18, net18/dollar)
 }
