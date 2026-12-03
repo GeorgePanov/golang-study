@@ -5,6 +5,7 @@ import (
 	"math/rand/v2"
 )
 
+// Условия, циклы и switch
 func s1l2() {
 	// l2task1()
 	// l2task2()

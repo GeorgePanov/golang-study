@@ -5,6 +5,7 @@ import (
 	"sort"
 )
 
+// Мапы
 func s1l4() {
 	testString := []string{"go", "java", "go"}
 	fmt.Println(TopKFrequent(testString, 5))

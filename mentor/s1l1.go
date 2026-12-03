@@ -13,6 +13,7 @@ line, _ := reader.ReadString('\n')	// вся строка целиком, с п�
 line = strings.TrimSpace(line)    	// убираем перевод строки
 */
 
+// Первая программа, переменные и типы
 func s1l1() {
 	l1task2()
 }

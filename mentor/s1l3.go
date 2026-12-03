@@ -8,6 +8,7 @@ import (
 	"unicode/utf8"
 )
 
+// Массивы, слайсы и строки
 func s1l3() {
 	// l3task1()
 	l3task2()
