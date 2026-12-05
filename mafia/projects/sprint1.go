@@ -4,6 +4,7 @@ import (
 	"bufio"
 	"fmt"
 	"os"
+	"sort"
 	"strconv"
 	"strings"
 )
@@ -50,8 +51,21 @@ func ProjectOne() {
 			vacationSlice = append(vacationSlice, currentVacancy)
 
 		case "list":
+			for _, vacation := range vacationSlice {
+				fmt.Println(vacation)
+			}
+
 		case "top":
-			// sort.Slice из урока про мапы
+			sortedVacationSlice := make([]Vacancy, len(vacationSlice))
+			copy(sortedVacationSlice, vacationSlice)
+
+			sort.Slice(sortedVacationSlice, func(i, j int) bool {
+				return sortedVacationSlice[i].Salary > sortedVacationSlice[j].Salary
+			})
+
+			for _, vacation := range sortedVacationSlice {
+				fmt.Println(vacation)
+			}
 		default:
 			fmt.Println("не знаю такую команду")
 		}
