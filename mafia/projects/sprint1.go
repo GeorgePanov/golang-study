@@ -71,13 +71,18 @@ func ProjectOne() {
 				Salary:  salary,
 			}
 			vacationSlice = append(vacationSlice, currentVacancy)
+			fmt.Println("Вакансия успешно добавлена!")
+			fmt.Println()
 
 		case "list":
+			fmt.Println("Список вакансий")
 			for _, vacation := range vacationSlice {
-				fmt.Println(vacation)
+				fmt.Printf("%10s | %10s | %10d\n", vacation.Company, vacation.Grade, vacation.Salary)
 			}
+			fmt.Println()
 
 		case "top":
+			fmt.Println("Отсортированные вакансии")
 			sortedVacationSlice := make([]Vacancy, len(vacationSlice))
 			copy(sortedVacationSlice, vacationSlice)
 
@@ -85,9 +90,22 @@ func ProjectOne() {
 				return sortedVacationSlice[i].Salary > sortedVacationSlice[j].Salary
 			})
 
-			for _, vacation := range sortedVacationSlice {
-				fmt.Println(vacation)
+			var n = len(sortedVacationSlice)
+
+			if len(parts) > 1 {
+				topN, err := strconv.Atoi(parts[1])
+				if err != nil {
+					fmt.Println("Ошибка при получении числа")
+					log.Fatal(err)
+				}
+				n = topN
 			}
+
+			for _, vacation := range sortedVacationSlice[:n] {
+				fmt.Printf("%10s | %10s | %10d\n", vacation.Company, vacation.Grade, vacation.Salary)
+			}
+			fmt.Println()
+
 		case "write":
 			vacationsToJSON := VacationsJSON{Vacations: vacationSlice}
 			vacationsJSONData, err := json.MarshalIndent(vacationsToJSON, "", "  ")
@@ -95,10 +113,18 @@ func ProjectOne() {
 				fmt.Println("Ошибка при записи в JSON")
 				log.Fatal(err)
 			}
-			os.WriteFile("./mafia/projects/MarshalIndent.json", vacationsJSONData, 0644)
+			err = os.WriteFile("./mafia/projects/MarshalIndent.json", vacationsJSONData, 0644)
+			if err != nil {
+				fmt.Println("Не удалось записать файл")
+				log.Fatal(err)
+			}
+
+			fmt.Println("Файл успешно записан")
+			fmt.Println()
 
 		default:
 			fmt.Println("не знаю такую команду")
+			fmt.Println()
 		}
 	}
 }
