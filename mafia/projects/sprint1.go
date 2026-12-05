@@ -30,14 +30,15 @@ func ProjectOne() {
 		log.Fatal(err)
 	}
 
-	var vacationsJson VacationsJSON
-	err = json.Unmarshal(readFile, &vacationsJson)
+	var vacationsFromJSON VacationsJSON
+	err = json.Unmarshal(readFile, &vacationsFromJSON)
 	if err != nil {
 		fmt.Println("Ошибка при преобразовании файла:")
 		log.Fatal(err)
 	}
 
-	fmt.Println(vacationsJson)
+	fmt.Println(vacationsFromJSON)
+	vacationSlice = append(vacationSlice, vacationsFromJSON.Vacations...)
 
 	scanner := bufio.NewScanner(os.Stdin)
 
@@ -87,6 +88,15 @@ func ProjectOne() {
 			for _, vacation := range sortedVacationSlice {
 				fmt.Println(vacation)
 			}
+		case "write":
+			vacationsToJSON := VacationsJSON{Vacations: vacationSlice}
+			vacationsJSONData, err := json.MarshalIndent(vacationsToJSON, "", "  ")
+			if err != nil {
+				fmt.Println("Ошибка при записи в JSON")
+				log.Fatal(err)
+			}
+			os.WriteFile("./mafia/projects/MarshalIndent.json", vacationsJSONData, 0644)
+
 		default:
 			fmt.Println("не знаю такую команду")
 		}

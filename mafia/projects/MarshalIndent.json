@@ -14,6 +14,41 @@
       "Company": "VK",
       "Grade": "Junior",
       "Salary": 100000
+    },
+    {
+      "Company": "Yandex",
+      "Grade": "Senior",
+      "Salary": 450000
+    },
+    {
+      "Company": "Sber",
+      "Grade": "Middle",
+      "Salary": 250000
+    },
+    {
+      "Company": "Tinkoff",
+      "Grade": "Middle",
+      "Salary": 280000
+    },
+    {
+      "Company": "Avito",
+      "Grade": "Senior",
+      "Salary": 380000
+    },
+    {
+      "Company": "Kaspersky",
+      "Grade": "Junior",
+      "Salary": 120000
+    },
+    {
+      "Company": "MTS",
+      "Grade": "Middle",
+      "Salary": 220000
+    },
+    {
+      "Company": "Rostelecom",
+      "Grade": "Junior",
+      "Salary": 90000
     }
   ]
 }
