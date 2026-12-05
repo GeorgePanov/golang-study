@@ -1,0 +1,19 @@
+{
+  "Vacations": [
+    {
+      "Company": "Ozon",
+      "Grade": "Middle",
+      "Salary": 200000
+    },
+    {
+      "Company": "WB",
+      "Grade": "Senior",
+      "Salary": 400000
+    },
+    {
+      "Company": "VK",
+      "Grade": "Junior",
+      "Salary": 100000
+    }
+  ]
+}

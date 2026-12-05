@@ -2,7 +2,9 @@ package projects
 
 import (
 	"bufio"
+	"encoding/json"
 	"fmt"
+	"log"
 	"os"
 	"sort"
 	"strconv"
@@ -10,13 +12,32 @@ import (
 )
 
 type Vacancy struct {
-	Company string
-	Grade   string
-	Salary  int
+	Company string `json:"Company"`
+	Grade   string `json:"Grade"`
+	Salary  int    `json:"Salary"`
+}
+
+type VacationsJSON struct {
+	Vacations []Vacancy `json:"Vacations"`
 }
 
 func ProjectOne() {
 	vacationSlice := []Vacancy{}
+
+	readFile, err := os.ReadFile("./mafia/projects/MarshalIndent.json")
+	if err != nil {
+		fmt.Println("Ошибка при чтении файла:")
+		log.Fatal(err)
+	}
+
+	var vacationsJson VacationsJSON
+	err = json.Unmarshal(readFile, &vacationsJson)
+	if err != nil {
+		fmt.Println("Ошибка при преобразовании файла:")
+		log.Fatal(err)
+	}
+
+	fmt.Println(vacationsJson)
 
 	scanner := bufio.NewScanner(os.Stdin)
 
