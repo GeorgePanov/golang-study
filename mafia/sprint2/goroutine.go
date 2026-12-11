@@ -38,7 +38,7 @@ func Goroutine() {
 //
 // Используем defer wg.Done(), чтобы гарантировать уменьшение счетчика.
 
-func WaitGroupExample() {
+func waitGroupExample() {
 	var wg sync.WaitGroup
 
 	wg.Add(2)
@@ -65,7 +65,7 @@ func WaitGroupExample() {
 // Отправка: channel <- value
 // Получение: value := <-channel
 
-func ChannelExample() {
+func channelExample() {
 	messages := make(chan string)
 
 	go func() {
@@ -94,7 +94,7 @@ func ChannelExample() {
 // Отправка блокируется, когда буфер заполнен.
 // Получение блокируется, когда буфер пуст.
 
-func BufferedChannelExample() {
+func bufferedChannelExample() {
 	ch := make(chan int, 2)
 
 	ch <- 10
