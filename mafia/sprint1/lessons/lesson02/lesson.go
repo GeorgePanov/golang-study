@@ -1,4 +1,4 @@
-package main
+package lesson02
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 // Условия, циклы и switch
-func s1l2() {
+func Run() {
 	// l2task1()
 	// l2task2()
 	l2task3()

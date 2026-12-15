@@ -1,4 +1,4 @@
-package main
+package lesson03
 
 import (
 	"bufio"
@@ -9,7 +9,7 @@ import (
 )
 
 // Массивы, слайсы и строки
-func s1l3() {
+func Run() {
 	// l3task1()
 	l3task2()
 }

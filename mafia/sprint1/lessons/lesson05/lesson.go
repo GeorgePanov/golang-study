@@ -1,4 +1,4 @@
-package main
+package lesson05
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 // Функции, ошибки, defer и panic
-func s1l5() {
+func Run() {
 	// fmt.Println(s1l5task1(1, 0))
 	// fmt.Println(s1l5task1(15, 4))
 	// fmt.Println(s1l5task1(1, 2))

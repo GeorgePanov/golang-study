@@ -1,4 +1,4 @@
-package projects
+package projectOne
 
 import (
 	"bufio"
@@ -21,10 +21,12 @@ type VacationsJSON struct {
 	Vacations []Vacancy `json:"Vacations"`
 }
 
-func ProjectOne() {
+const dataFile = "mafia/sprint1/project/vacancies.json"
+
+func Run() {
 	vacationSlice := []Vacancy{}
 
-	readFile, err := os.ReadFile("./mafia/projects/MarshalIndent.json")
+	readFile, err := os.ReadFile(dataFile)
 	if err != nil {
 		fmt.Println("Ошибка при чтении файла:")
 		log.Fatal(err)
@@ -113,7 +115,7 @@ func ProjectOne() {
 				fmt.Println("Ошибка при записи в JSON")
 				log.Fatal(err)
 			}
-			err = os.WriteFile("./mafia/projects/MarshalIndent.json", vacationsJSONData, 0644)
+			err = os.WriteFile(dataFile, vacationsJSONData, 0644)
 			if err != nil {
 				fmt.Println("Не удалось записать файл")
 				log.Fatal(err)

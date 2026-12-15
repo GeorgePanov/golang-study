@@ -1,4 +1,4 @@
-package main
+package lesson06
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 // Интерфейсы
-func s1l6() {
+func Run() {
 	notify(Email{}, "Георгий")
 	notify(Telegram{}, "Александр")
 	notify(SMS{}, "Сергей")

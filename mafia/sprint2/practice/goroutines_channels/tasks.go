@@ -1,4 +1,4 @@
-package sprint2
+package goroutineschannels
 
 import (
 	"fmt"
@@ -20,7 +20,7 @@ import (
 - Не используй time.Sleep() для ожидания завершения горутины.
 */
 
-func trainingGoroutines() {
+func task1() {
 	var wg sync.WaitGroup
 
 	wg.Add(1)
@@ -420,7 +420,7 @@ func filtered(chFrom chan int, chTo chan int) {
 }
 
 /**
-1. Параллельная обработка заказов
+11. Параллельная обработка заказов
 Есть список заказов:
 orders := []int{100, 200, 300, 400, 500, 600, 700, 800}
 
@@ -477,7 +477,7 @@ func task11() {
 }
 
 /**
-2. Worker Pool с несколькими каналами
+12. Worker Pool с несколькими каналами
 Есть список чисел:
 numbers := []int{2, 5, 8, 10, 15, 20, 25, 30, 35, 40}
 
@@ -542,7 +542,7 @@ func worker(index int, jobs <-chan int, results chan<- int, wg *sync.WaitGroup) 
 }
 
 /**
-3. Система загрузки файлов
+13. Система загрузки файлов
 Представь, что у тебя есть список файлов:
 files := []string{
     "file1.txt",
@@ -632,7 +632,7 @@ func workerForTask13(index int, jobs <-chan string, results chan<- resultTask13,
 }
 
 /**
-4. Pipeline: обработка заказов
+14. Pipeline: обработка заказов
 Реализуй конвейер из четырех этапов.
 
 Входные данные:
@@ -719,7 +719,7 @@ func task14() {
 }
 
 /**
-5. Система обработки задач с приоритетами
+15. Система обработки задач с приоритетами
 Это уже небольшая имитация реальной backend-системы.
 
 Есть две очереди задач:

@@ -1,4 +1,4 @@
-package main
+package lesson04
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 // Мапы
-func s1l4() {
+func Run() {
 	testString := []string{"go", "java", "go"}
 	fmt.Println(TopKFrequent(testString, 5))
 

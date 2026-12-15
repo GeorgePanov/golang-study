@@ -1,4 +1,4 @@
-package sprint2
+package lessons
 
 import (
 	"fmt"

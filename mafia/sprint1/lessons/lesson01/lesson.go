@@ -1,4 +1,4 @@
-package main
+package lesson01
 
 import "fmt"
 
@@ -14,7 +14,7 @@ line = strings.TrimSpace(line)    	// убираем перевод строки
 */
 
 // Первая программа, переменные и типы
-func s1l1() {
+func Run() {
 	l1task2()
 }
 

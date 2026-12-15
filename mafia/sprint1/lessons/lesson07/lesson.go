@@ -1,4 +1,4 @@
-package main
+package lesson07
 
 import (
 	"fmt"
@@ -6,7 +6,7 @@ import (
 )
 
 // Дженерики, middleware
-func s1l7() {
+func Run() {
 	result := withTimer(checkDataBase)
 	result()
 }
