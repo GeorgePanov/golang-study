@@ -1,7 +1,9 @@
 package main
 
-import projectOne "study_go/mafia/sprint1/project"
+import (
+	syncpractice "study_go/mafia/sprint2/practice/sync"
+)
 
 func main() {
-	projectOne.Run()
+	syncpractice.Run()
 }
