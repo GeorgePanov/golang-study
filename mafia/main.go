@@ -1,9 +1,7 @@
 package main
 
-import (
-	syncpractice "study_go/mafia/sprint2/practice/sync"
-)
+import "study_go/mafia/sprint2/practice/go_context"
 
 func main() {
-	syncpractice.Run()
+	go_context.Run()
 }
