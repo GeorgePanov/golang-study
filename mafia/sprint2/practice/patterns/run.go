@@ -1,5 +1,5 @@
 package patterns
 
 func Run() {
-	task3()
+	task4()
 }
