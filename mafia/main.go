@@ -1,7 +1,7 @@
 package main
 
-import "study_go/mafia/sprint2/practice/go_context"
+import "study_go/mafia/sprint2/practice/patterns"
 
 func main() {
-	go_context.Run()
+	patterns.Run()
 }
